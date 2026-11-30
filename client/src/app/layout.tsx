@@ -3,6 +3,8 @@ import { FixMateDemoRoot } from "@/components/fixmate-demo-root";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  metadataBase: new URL("https://fixmate-dusky.vercel.app"),
   title: { default: "FixMate — Smart Device & Home Appliance Repair Service Platform", template: "%s | FixMate" },
   description: "A complete FixMate repair-service demo with customer, technician and admin workflows.",
   applicationName: "FixMate",
